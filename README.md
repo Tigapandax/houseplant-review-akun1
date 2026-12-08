@@ -6,7 +6,7 @@
 
 A houseplant's one-line performance review of its caretaker, in the plant's own voice:
 
-> My human mists my leaves for his photos while my roots sit thirsty in dry soil — five stars online, two stars in the soil.
+> He mists my leaves for photos while my roots go thirsty — five stars online, two stars in the soil.
 
 Leaf-misting photographs well and does almost nothing for the plant; the roots are the part that drinks. The review rates the gap between the plant's public image and its soil.
 

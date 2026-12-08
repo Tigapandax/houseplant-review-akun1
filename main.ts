@@ -14,10 +14,13 @@ import { join } from "node:path";
 
 // The review. Angle: leaf-misting is cosmetic — it photographs well
 // and does almost nothing for the plant — while the roots, the part
-// that actually drinks, sit thirsty. The plant rates the gap between
+// that actually drinks, go thirsty. The plant rates the gap between
 // its public image and its soil: five stars online, two in the soil.
+// Revised tighter after the first draft: "My human... for his photos
+// while my roots sit thirsty in dry soil" spent words the punchline
+// did not need; "go thirsty" is shorter and lands harder.
 const ENTRY =
-  "My human mists my leaves for his photos while my roots sit thirsty in dry soil — five stars online, two stars in the soil.";
+  "He mists my leaves for photos while my roots go thirsty — five stars online, two stars in the soil.";
 
 const MAX_CHARS = 199;
 const MIN_CHARS = 1;
